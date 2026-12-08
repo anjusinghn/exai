@@ -142,17 +142,6 @@ export default function ChatsPage() {
             Send
           </button>
         </div>
-        <div className="mt-4 text-center text-xs text-gray-500">
-          developed by <span className="font-semibold">@rishivhavle</span> |{" "}
-          <a
-            href="https://syncline.tech"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline hover:text-gray-300"
-          >
-            syncline.tech
-          </a>
-        </div>
       </footer>
     </div>
   );

@@ -104,7 +104,7 @@ export default function UploadChat() {
           <span className="text-3xl font-bold">Exai</span>
         </div>
         <a
-          href="https://github.com/kaizen403/exai"
+          href="https://github.com/anjusinghn/exai"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center space-x-1 text-gray-300 hover:text-gray-100"
@@ -131,12 +131,12 @@ export default function UploadChat() {
           <p className="mt-1 text-xs text-gray-500">
             Code is open source at{" "}
             <a
-              href="https://github.com/kaizen403/exai"
+              href="https://github.com/anjusinghn/exai"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-gray-300"
             >
-              github.com/kaizen403/exai
+              github.com/anjusinghn/exai
             </a>
           </p>
         </header>
